@@ -1,0 +1,55 @@
+1. (1967.01.15);Green Bay Packers (1);Kansas City Chiefs (1);35-10;61946
+2. (1968.01.14);Green Bay Packers (2);Oakland Raiders (1);33-14;75546
+3. (1969.01.12);New York Jets (1);Baltimore Colts (1);16-7;75389
+4. (1970.01.11);Kansas City Chiefs (2);Minnesota Vikings (1);23-7;80562
+5. (1971.01.17);Baltimore Colts (2);Dallas Cowboys (1);16-13;79204
+6. (1972.01.16);Dallas Cowboys (2);Miami Dolphins (1);24-3;81023
+7. (1973.01.14);Miami Dolphins (2);Washington Redskins (1);14-7;90182
+8. (1974.01.13);Miami Dolphins (3);Minnesota Vikings (2);24-7;71882
+9. (1975.01.12);Pittsburgh Steelers (1);Minnesota Vikings (3);16-6;80997
+10. (1976.01.18);Pittsburgh Steelers (2);Dallas Cowboys (3);21-17;80187
+11. (1977.01.09);Oakland Raiders (2);Minnesota Vikings (4);32-14;103438
+12. (1978.01.15);Dallas Cowboys (4);Denver Broncos (1);27-10;76400
+13. (1979.01.21);Pittsburgh Steelers (3);Dallas Cowboys (5);35-31;79484
+14. (1980.01.20);Pittsburgh Steelers (4);Los Angeles Rams (1);31-19;103985
+15. (1981.01.25);Oakland Raiders (3);Philadelphia Eagles (1);27-10;76135
+16. (1982.01.24);San Francisco 49ers (1);Cincinnati Bengals (1);26-21;81270
+17. (1983.01.30);Washington Redskins (2);Miami Dolphins (4);27-17;103667
+18. (1984.01.22);Los Angeles Raiders (1);Washington Redskins (3);38-9;72920
+19. (1985.01.20);San Francisco 49ers (2);Miami Dolphins (5);38-16;84059
+20. (1986.01.26);Chicago Bears (1);New England Patriots (1);46-10;73818
+21. (1987.01.25);New York Giants (1);Denver Broncos (2);39-20;101063
+22. (1988.01.31);Washington Redskins (4);Denver Broncos (3);42-10;73302
+23. (1989.01.22);San Francisco 49ers (3);Cincinnati Bengals (2);20-16;75129
+24. (1990.01.28);San Francisco 49ers (4);Denver Broncos (4);55-10;72919
+25. (1991.01.27);New York Giants (2);Buffalo Bills (1);20-19;73813
+26. (1992.01.26);Washington Redskins (5);Buffalo Bills (2);37-24;63130
+27. (1993.01.31);Dallas Cowboys (6);Buffalo Bills (3);52-17;98374
+28. (1994.01.30);Dallas Cowboys (7);Buffalo Bills (4);30-13;72817
+29. (1995.01.29);San Francisco 49ers (5);San Diego Chargers (1);49-26;74107
+30. (1996.01.28);Dallas Cowboys (8);Pittsburgh Steelers (5);27-17;76347
+31. (1997.01.26);Green Bay Packers (3);New England Patriots (2);35-21;72301
+32. (1998.01.25);Denver Broncos (5);Green Bay Packers (4);31-24;68912
+33. (1999.01.31);Denver Broncos (6);Atlanta Falcons (1);34-19;74803
+34. (2000.01.30);St. Louis Rams (1);Tennessee Titans (1);23-16;72625
+35. (2001.01.28);Baltimore Ravens (1);New York Giants (3);34-7;71921
+36. (2002.02.03);New England Patriots (3);St. Louis Rams (2);20-17;72922
+37. (2003.01.26);Tampa Bay Buccaneers (1);Oakland Raiders (4);48-21;67603
+38. (2004.02.01);New England Patriots (4);Carolina Panthers (1);32-29;71525
+39. (2005.02.06);New England Patriots (5);Philadelphia Eagles (2);24-21;78125
+40. (2006.02.05);Pittsburgh Steelers (6);Seattle Seahawks (1);21-10;68206
+41. (2007.02.04);Indianapolis Colts (1);Chicago Bears (2);29-17;74512
+42. (2008.02.03);New York Giants (4);New England Patriots (6);17-14;71101
+43. (2009.02.01);Pittsburgh Steelers (7);Arizona Cardinals (1);27-23;70774
+44. (2010.02.07);New Orleans Saints (1);Indianapolis Colts (2);31-17;74059
+45. (2011.02.06);Green Bay Packers (5);Pittsburgh Steelers (8);31-25;103219
+46. (2012.02.05);New York Giants (5);New England Patriots (7);21-17;68658
+47. (2013.02.03);Baltimore Ravens (2);San Francisco 49ers (6);34-31;71024
+48. (2014.02.02);Seattle Seahawks (2);Denver Broncos (7);43-8;82529
+49. (2015.02.01);New England Patriots (8);Seattle Seahawks (3);28-24;70288
+50. (2016.02.07);Denver Broncos (8);Carolina Panthers (2);24-10;71088
+51. (2017.02.05);New England Patriots (9);Atlanta Falcons (2);34-28;70807
+52. (2018.02.04);Philadelphia Eagles (3);New England Patriots (10);41-33;67612
+53. (2019.02.03);New England Patriots (11);Los Angeles Rams (2);13-3;70081
+54. (2020.02.02);Kansas City Chiefs (3);San Francisco 49ers (7);31-20;62417
+55. (2021.02.07);Tampa Bay Buccaneers (2);Kansas City Chiefs (4);31-9;24835
